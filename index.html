@@ -161,7 +161,8 @@
       .reel-art{aspect-ratio:16/10}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-  </style>
+  .hero-intro{max-width:510px;color:var(--soft);margin:1rem 0 0;font-size:1rem}.philosophy-quote{font:500 clamp(1.7rem,3vw,2.8rem)/1.2 var(--serif);margin:2rem 0;padding-left:1.2rem;border-left:1px solid var(--accent)}.principles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}.principles strong,.principles span{display:block}.principles strong{color:var(--accent);font-weight:500}.principles span{color:var(--soft);font-size:.85rem}.writing{background:var(--charcoal);border-top:1px solid var(--line)}.writing-copy{max-width:650px;color:var(--soft)}@media(max-width:720px){.hero-content{padding-top:95px;padding-bottom:48px}.hero h1{font-size:clamp(4rem,21vw,9rem)}.principles{grid-template-columns:1fr}.hero-intro{font-size:.9rem}}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -171,7 +172,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#feature">The Warren</a>
-        <a href="#approach">On Set</a>
+        <a href="#approach">Approach</a><a href="#writing">Writing</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
         <a class="studio-link" href="https://www.goldwoodcinema.com" target="_blank" rel="noopener noreferrer">Goldwood Cinema ↗</a>
@@ -179,7 +180,7 @@
       <details class="mobile-nav" id="mobile-nav">
         <summary>Menu</summary>
         <nav class="mobile-links" aria-label="Mobile navigation">
-          <a href="#work">Work</a><a href="#feature">The Warren</a><a href="#approach">On Set</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://www.goldwoodcinema.com" target="_blank" rel="noopener noreferrer">Goldwood Cinema ↗</a>
+          <a href="#work">Work</a><a href="#feature">The Warren</a><a href="#approach">Approach</a><a href="#writing">Writing</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://www.goldwoodcinema.com" target="_blank" rel="noopener noreferrer">Goldwood Cinema ↗</a>
         </nav>
       </details>
     </div>
@@ -191,8 +192,8 @@
       <div class="wrap hero-content">
         <p class="eyebrow">Writer · Director · Producer</p>
         <h1 id="hero-title"><span>Johnny</span><span>Olvera</span></h1>
-        <p class="hero-positioning">The Producer’s Director</p>
-        <p class="hero-tagline">Creative Vision. Production Discipline.</p>
+        <p class="hero-positioning">The Producer’s Director.</p>
+        <p class="hero-tagline">Creative Vision. Production Discipline.</p><p class="hero-intro">A filmmaker shaped by performance, driven by story and grounded in the realities of production.</p>
         <div class="actions">
           <a class="action-button action-primary video-trigger" href="https://www.youtube.com/watch?v=t8nIq_HnDp4" data-video-id="t8nIq_HnDp4" data-video-title="Johnny Olvera Director Reel">Watch Director Reel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
           <a class="action-link action-secondary" href="#work">Explore Work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
@@ -204,7 +205,7 @@
       <div class="wrap">
         <div class="section-head">
           <div><p class="index-note">01 / Work</p><h2 class="section-title" id="work-title">Let the work speak.</h2></div>
-          <p class="section-deck">Performance-led storytelling across narrative, commercial, and music-driven work.</p>
+          <p class="section-deck">Performance-led storytelling across narrative, commercial, and music-driven work. Available for directing collaborations with agencies, brands and production companies.</p>
         </div>
         <a class="reel-art video-trigger" href="https://www.youtube.com/watch?v=t8nIq_HnDp4" data-video-id="t8nIq_HnDp4" data-video-title="Johnny Olvera Director Reel" aria-label="Play Johnny Olvera director reel">
           <img src="images/johnny-olvera-director-reel.jpg" alt="Still from Johnny Olvera's director reel" loading="lazy">
@@ -224,7 +225,7 @@
           </div>
           <div class="feature-copy">
             <p class="lead">A mystery told through five shifting points of view.</p>
-            <p>My debut feature brings character, tension, and a deliberately controlled visual language together in a film made with an independent crew and an unusually compressed shooting schedule.</p>
+            <p>My debut feature explores how perspective shapes our understanding of truth, bringing character, tension and a deliberately controlled visual language together. The film is available on Tubi and was nominated for a 2025 SAG-AFTRA American Scene Award.</p>
             <div class="feature-links">
               <a class="video-trigger" href="https://www.youtube.com/watch?v=lr25jL8Ihcc" data-video-id="lr25jL8Ihcc" data-video-title="The Warren — Official Trailer">Watch Trailer ↗</a>
               <a href="https://tubitv.com/movies/100047968/the-warren" target="_blank" rel="noopener noreferrer">Watch Film ↗</a>
@@ -245,21 +246,22 @@
       <div class="wrap approach-layout">
         <figure class="approach-image"><img src="images/johnny-olvera-directing.jpg" alt="Johnny Olvera working with the camera and crew on set" loading="lazy"></figure>
         <div class="approach-copy">
-          <p class="index-note">03 / On Set</p>
-          <h2 id="approach-title">The work behind the frame.</h2>
+          <p class="index-note">03 / Directorial Philosophy</p>
+          <h2 id="approach-title">Performance. Story. Execution.</h2>
           <p>I began as an actor. It taught me to listen for the truth of a scene before deciding how to photograph it.</p>
           <p>Twelve years as a script supervisor sharpened the other side of that instinct: coverage, continuity, preparation, and the consequences of every decision after the camera stops rolling.</p>
-          <p>Today those disciplines work together. Performance sets the intention. Production discipline protects it.</p>
+          <p>Today those disciplines work together.</p><blockquote class="philosophy-quote">Performance sets the intention. Production discipline protects it.</blockquote><div class="principles"><div><strong>Performance</strong><span>Find the emotional truth.</span></div><div><strong>Story</strong><span>Make every frame meaningful.</span></div><div><strong>Execution</strong><span>Protect the creative vision.</span></div></div>
         </div>
       </div>
     </section>
 
+    <section class="section writing" id="writing" aria-labelledby="writing-title"><div class="wrap"><div class="section-head"><div><p class="index-note">04 / Writing &amp; Development</p><h2 class="section-title" id="writing-title">The unexpected within the familiar.</h2></div><p class="section-deck">I write character-driven stories across film, television and animation, drawn to emotional contradictions, distinctive worlds and unconventional premises within recognizable genres.</p></div><p class="writing-copy">I welcome conversations with producers, creative partners and literary representatives who share an interest in distinctive, commercially minded storytelling.</p><a class="action-link action-primary" href="https://goldwoodcinema.com/#slate">Explore original properties at Goldwood Cinema ↗</a></div></section>
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="wrap">
         <div class="about-grid">
           <figure class="about-photo"><img src="images/johnny-olvera-portrait.jpg" alt="Portrait of Johnny Olvera" loading="lazy"></figure>
           <div class="about-copy">
-            <p class="index-note">04 / About</p>
+            <p class="index-note">05 / About &amp; On Set</p>
             <h2 id="about-title">Both sides of the camera.</h2>
             <p>I’m Johnny Olvera, a writer, director, producer, and founder of Goldwood Cinema. More than three decades as a SAG-AFTRA actor and twelve years in script supervision shaped how I approach the craft—from the vulnerability of performance to the precision of execution.</p>
             <p>I’m drawn to character-driven stories with visual ambition, emotional contradiction, and something human beneath the genre. I believe the most useful creative vision is one a production can actually deliver.</p>
@@ -267,7 +269,7 @@
           </div>
         </div>
         <div class="studio">
-          <div><p class="eyebrow">Goldwood Cinema</p><p>Original films, series, and creative development live at the studio—not crowded onto this personal directing portfolio.</p></div>
+          <div><p class="eyebrow">Goldwood Cinema</p><p>Goldwood Cinema develops original entertainment, cinematic brand campaigns and international creative partnerships. For full-service creative production and original IP, explore the company.</p></div>
           <a class="action-link action-primary" href="https://www.goldwoodcinema.com" target="_blank" rel="noopener noreferrer">Explore Goldwood Cinema ↗</a>
         </div>
       </div>
@@ -275,10 +277,10 @@
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <p class="index-note">05 / Contact</p>
+        <p class="index-note">06 / Contact</p>
         <h2 id="contact-title">Let’s make something worth watching.</h2>
-        <p>For directing, producing, and select creative collaborations, I welcome thoughtful introductions and material worth discussing.</p>
-        <a class="email-link" href="mailto:johnny@goldwoodcinema.com?subject=Directing%20%26%20Production%20Inquiry">johnny@goldwoodcinema.com ↗</a>
+        <p>For narrative and commercial directing, literary representation, producing and select creative collaborations, I welcome thoughtful introductions and material worth discussing.</p>
+        <a class="email-link" href="mailto:johnny@goldwoodcinema.com?subject=Creative%20Collaboration%20Inquiry">johnny@goldwoodcinema.com ↗</a>
       </div>
     </section>
   </main>
